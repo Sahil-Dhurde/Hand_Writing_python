@@ -1,0 +1,18 @@
+# Air Writing on Transparent Screen — Dependencies
+# Install all with: pip install -r requirements.txt
+
+# Core
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Advanced (MediaPipe hand tracking)
+mediapipe>=0.10.0
+
+# OCR (optional bonus)
+pytesseract>=0.3.10
+Pillow>=10.0.0
+
+# Tesseract binary (NOT a pip package — install separately):
+#   Windows : https://github.com/UB-Mannheim/tesseract/wiki
+#   macOS   : brew install tesseract
+#   Linux   : sudo apt install tesseract-ocr
